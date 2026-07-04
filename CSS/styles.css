@@ -191,6 +191,13 @@ header {
 
 /* PERFIL */
 
+.columna{
+
+    flex: 1;
+    background-color: #f0f0f0;
+    padding:20px;
+}
+
 .perfil{
     display:flex;
     justify-content:center;
@@ -210,6 +217,10 @@ header {
     border-radius:20px;
 
     padding:35px;
+
+    display: flex;
+
+    gap: 20px;
 }
 
 .perfil h2{
