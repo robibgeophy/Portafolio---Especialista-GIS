@@ -1329,3 +1329,18 @@ h3.food-name{ font-size:.85rem; font-weight:400; color:#cfd5df; margin:6px 0 12p
   font-weight:600;
   color:var(--text);
 }
+
+.acerca p a{ color:var(--accent); border-bottom:1px solid rgba(0,214,184,.4); }
+.acerca p a:hover{ border-bottom-color:var(--accent); }
+
+.tag-merged{
+  display:inline-block;
+  margin-left:6px;
+  padding:2px 10px;
+  font-size:.7rem;
+  font-weight:600;
+  color:#fff;
+  background:#8250df;      /* morado de GitHub */
+  border-radius:999px;
+  vertical-align:middle;
+}
